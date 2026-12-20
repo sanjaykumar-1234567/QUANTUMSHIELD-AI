@@ -1,0 +1,26 @@
+{
+  "model_id": "leaklab_nearest_centroid_v20",
+  "metrics": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "classes": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        6,
+        0
+      ],
+      [
+        0,
+        7
+      ]
+    ],
+    "inference_ms": 0.3207
+  },
+  "sha256": "4fd18cfc2edabdeded5f5e28c141a8c2782a744077f69cc40b4310ff5aa4168b"
+}

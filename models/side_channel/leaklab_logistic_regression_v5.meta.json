@@ -1,0 +1,26 @@
+{
+  "model_id": "leaklab_logistic_regression_v5",
+  "metrics": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision_macro": 1.0,
+    "recall_macro": 1.0,
+    "f1_macro": 1.0,
+    "classes": [
+      0,
+      1
+    ],
+    "confusion_matrix": [
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "inference_ms": 0.0304
+  },
+  "sha256": "2c6dca32c4e88591201213507765ebec01b3f29c6fa74e0eb41a7906bffb4f17"
+}

@@ -1,0 +1,24 @@
+{
+  "domain": "example.org",
+  "source": "Controlled Phase 2 CT Sample Fixture",
+  "records": [
+    {
+      "ct_id": 100001,
+      "issuer_name": "C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+      "common_name": "www.example.org",
+      "name_value": "www.example.org\nexample.org",
+      "not_before": "2026-01-01T00:00:00",
+      "not_after": "2027-01-01T23:59:59",
+      "serial_number": "0a1b2c3d4e5f"
+    },
+    {
+      "ct_id": 100002,
+      "issuer_name": "C=US, O=Let's Encrypt, CN=E6",
+      "common_name": "api.example.org",
+      "name_value": "api.example.org",
+      "not_before": "2026-10-01T00:00:00",
+      "not_after": "2026-12-30T23:59:59",
+      "serial_number": "0f9e8d7c6b5a"
+    }
+  ]
+}

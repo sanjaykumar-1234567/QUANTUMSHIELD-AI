@@ -1,0 +1,5 @@
+# Sample project manifest for testing QUANTUMSHIELD software integrity without exposing real code
+cryptography==41.0.0
+pycryptodome==3.19.0
+requests==2.31.0
+example-typosquat-crypto==0.0.1

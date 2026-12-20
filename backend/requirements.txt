@@ -1,0 +1,27 @@
+# QUANTUMSHIELD AI - Backend Dependencies (Python 3.12)
+# Core Web & API
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+httpx>=0.27.0
+
+# Data & Scientific Computing
+numpy>=1.26.4
+pandas>=2.2.3
+
+# Machine Learning & Graph Intelligence
+xgboost>=2.1.2
+networkx>=3.4.2
+# Note: scikit-learn>=1.5.2 is optional on Windows hosts where Application Control blocks murmurhash.pyd
+# scikit-learn>=1.5.2
+
+# Cryptography & Benchmarking
+cryptography>=43.0.3
+pycryptodome>=3.21.0
+psutil>=6.1.0
+# Post-Quantum Cryptography (requires liboqs C shared library; see Dockerfile.pqc for Linux/WSL2)
+liboqs-python>=0.17.0
+
+# Testing
+pytest>=8.3.3
